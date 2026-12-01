@@ -58,7 +58,7 @@ Tipo incorrecto (número en vez de texto)
 
 Las pruebas exitosas deben devolver código 201, las negativas 400.
 
-Tecnologías usadas
+## Tecnologías Usadas
 
 Python
 
