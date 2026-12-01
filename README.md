@@ -1,4 +1,4 @@
-# Pruebas para el parámetro firstName al crear un/a usuario/a en []
+# Pruebas para el parámetro Name al crear un/a usuario/a en []
 Este proyecto contiene pruebas automatizadas para el endpoint de Crear Kit de la aplicación Urban Grocers.
 Las pruebas revisan cómo funciona el campo name cuando se crea un kit para un usuario.
 
